@@ -98,18 +98,28 @@ export const experiences: Experience[] = [
     location: 'Hoboken, NJ',
     period: 'Campus',
     summary:
-      'Course assistant for the computer science program, alongside my own classes.',
-    points: [],
-    tags: ['Teaching'],
+      'Course assistant for the computer science program at Stevens Institute of Technology, teaching courses in fundamentals of Computer Science, Discrete Mathematics, and Algorithms.',
+    points: [
+      'Helped students understand the material and concepts of the course.',
+      'Graded assignments and exams.',
+      'Helped students with homework and projects.',
+      'Taught lab sessions to help deepen students\' understanding of course material and build on concepts covered in class.'
+    ],
+    tags: ['Teaching', 'Computer Science', 'Discrete Mathematics', 'Algorithms'],
   },
   {
     role: 'Member',
     organization: 'Stevens Blueprint',
     location: 'Hoboken, NJ',
     period: 'Campus',
-    summary: 'Member of the Stevens Blueprint club.',
-    points: [],
-    tags: ['Student org'],
+    summary: 'Member of the Stevens Blueprint club. Built a component-based site for a non-profit organization using Payload CMS and React.',
+    points: [
+      'Used Payload CMS to manage the content of the site.',
+      'Used React to build the components of the site.',
+      'Used Docker to containerize the site.',
+      'Used MongoDB to store the data for the components.',
+    ],
+    tags: ['Student org', 'React', 'MongoDB', 'Docker'],
   },
 ]
 
@@ -203,17 +213,6 @@ export const projects: Project[] = [
     category: 'Systems',
     tags: ['C', 'Memory'],
     links: [],
-  },
-  {
-    title: 'LifeTracker',
-    period: 'Personal',
-    summary: 'A personal app for keeping tasks and finances in one place.',
-    points: [
-      'Started as a single place to track day-to-day work and money instead of splitting them across tools.',
-    ],
-    category: 'Software',
-    tags: ['Personal'],
-    links: [{ label: 'GitHub', href: 'https://github.com/Ejinks2/LifeTracker' }],
   },
   {
     title: 'Custom desktop',
